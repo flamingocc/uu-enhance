@@ -9,6 +9,12 @@
 [![Build](https://img.shields.io/github/actions/workflow/status/MiaM1ku/uu-enhance/release.yml?style=flat-square&labelColor=24292F&color=3B434E)](https://github.com/MiaM1ku/uu-enhance/actions/workflows/release.yml)
 [![LINUX DO](https://img.shields.io/badge/LINUX%20DO-%E7%A4%BE%E5%8C%BA-3B434E?style=flat-square&labelColor=24292F)](https://linux.do)
 
+> **建立p2p之后你管的找吗你**
+>
+> 现已对uu远程项目组好感度降低为负
+
+![网易UU远程沟通记录](assets/uu-notice.jpg)
+
 ## 功能说明
 
 ### 1. 被控期间仍可远控其他主机
